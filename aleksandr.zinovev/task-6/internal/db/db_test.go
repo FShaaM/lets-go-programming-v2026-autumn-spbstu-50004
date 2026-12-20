@@ -57,6 +57,7 @@ func TestDBService_GetNames(t *testing.T) {
 
 			database, sqlMock, err := sqlmock.New()
 			require.NoError(subTest, err)
+
 			defer func() {
 				_ = database.Close()
 			}()
@@ -133,6 +134,7 @@ func TestDBService_GetUniqueNames(t *testing.T) {
 
 			database, sqlMock, err := sqlmock.New()
 			require.NoError(subTest, err)
+
 			defer func() {
 				_ = database.Close()
 			}()
